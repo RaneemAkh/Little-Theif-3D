@@ -1,0 +1,9 @@
+{
+  "name": "little-thief-3d",
+  "version-string": "1.0.0",
+  "dependencies": [
+    "freeglut",
+    "glew",
+    "devil"
+  ]
+}
