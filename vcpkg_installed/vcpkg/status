@@ -1,0 +1,304 @@
+Package: vcpkg-cmake-config
+Version: 2026-07-21
+Architecture: x64-windows
+Multi-Arch: same
+Abi: eedfe22a38e91b21c27f3be1ce12ebfb2dbac1bfdcaf485b54dce4e17022c955
+Status: install ok installed
+
+Package: vcpkg-cmake
+Version: 2026-11-09
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 5ba03104b1246a4a71d536da8e5a6fd8a3897b01577c77a31f31d7d89cf46688
+Status: install ok installed
+
+Package: zlib
+Version: 1.4
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: e59d73d7c1f6b287a1f1350eb6cca5ab19699def5b03d084e80864c64f3e4ba0
+Description: A compression library
+Status: install ok installed
+
+Package: liblzma
+Version: 5.8.4
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 54e6fd2931cf86cf3a2cc220cac13d7b4398022e52f6901f21ef1f5957374177
+Description: Compression library with an API similar to that of zlib.
+Status: install ok installed
+
+Package: libjpeg-turbo
+Version: 3.2.1
+Port-Version: 1
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 489e5c39b4f1e025b64805f596f2d6bda0aebacd4780e83e69f416e0e47aec0e
+Description: libjpeg-turbo is a JPEG image codec that uses SIMD instructions (MMX, SSE2, NEON, AltiVec) to accelerate baseline JPEG compression and decompression on x86, x86-64, ARM, and PowerPC systems.
+Status: install ok installed
+
+Package: tiff
+Version: 4.7.2
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 4ac36e8ca4d7a081d9db80cb04cf3c07fa3bf5b22d768424792390d55ad4eb84
+Description: A library that supports the manipulation of TIFF image files
+Default-Features: jpeg, lzma, zip
+Status: install ok installed
+
+Package: tiff
+Feature: jpeg
+Depends: libjpeg-turbo
+Architecture: x64-windows
+Multi-Arch: same
+Description: Support JPEG compression in TIFF image files
+Status: install ok installed
+
+Package: tiff
+Feature: lzma
+Depends: liblzma
+Architecture: x64-windows
+Multi-Arch: same
+Description: Support LZMA compression in TIFF image files
+Status: install ok installed
+
+Package: tiff
+Feature: zip
+Depends: zlib
+Architecture: x64-windows
+Multi-Arch: same
+Description: Support ZIP/deflate compression in TIFF image files
+Status: install ok installed
+
+Package: zstd
+Version: 1.6.0
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 273afd54652a5c360fcd147d1c6d533524bc15b0261bfa229f9efe647ce35c07
+Description: Zstandard - Fast real-time compression algorithm
+Status: install ok installed
+
+Package: openjph
+Version: 0.32.0
+Port-Version: 1
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 6ace9298f19b995cd74a4492ab2af3d93f8fb7d4b68d7efc87d6e1fb8cac8730
+Description: Open-source implementation of JPEG2000 Part-15 (or JPH or HTJ2K)
+Status: install ok installed
+
+Package: libdeflate
+Version: 1.26
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 67a27157c985558bff00e4470f1973a2ec48bac3ae399c6d47442c1a9879e767
+Description: libdeflate is a library for fast, whole-buffer DEFLATE-based compression and decompression.
+Default-Features: compression, decompression, gzip, zlib
+Status: install ok installed
+
+Package: libdeflate
+Feature: compression
+Architecture: x64-windows
+Multi-Arch: same
+Description: Support compression
+Status: install ok installed
+
+Package: libdeflate
+Feature: decompression
+Architecture: x64-windows
+Multi-Arch: same
+Description: Support decompression
+Status: install ok installed
+
+Package: libdeflate
+Feature: gzip
+Architecture: x64-windows
+Multi-Arch: same
+Description: Support the gzip format
+Status: install ok installed
+
+Package: libdeflate
+Feature: zlib
+Architecture: x64-windows
+Multi-Arch: same
+Description: Support the zlib format
+Status: install ok installed
+
+Package: imath
+Version: 3.2.3
+Port-Version: 1
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: ebb8c77ef8aa708b2ebc5fe6d0cf79177851ddf98ea470e3fee6f039421220e4
+Description: Imath is a C++ and Python library of 2D and 3D vector, matrix, and math operations for computer graphics.
+Status: install ok installed
+
+Package: openexr
+Version: 3.5.5
+Depends: imath, libdeflate, openjph, vcpkg-cmake, vcpkg-cmake-config, zstd
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 7389328094d3bad6813116b1f521239ee2c1614202fe3d2f91c51ed34d7296cc
+Description: OpenEXR is a high dynamic-range (HDR) image file format developed by Industrial Light & Magic for use in computer imaging applications
+Status: install ok installed
+
+Package: libpng
+Version: 1.6.59
+Port-Version: 1
+Depends: vcpkg-cmake, vcpkg-cmake-config, zlib
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 4efb30e35cd9ced34c61b17821b1b2cbf2a9b5dc8443189835b58b9d35c9b846
+Description: libpng is a library implementing an interface for reading and writing PNG (Portable Network Graphics) format files
+Status: install ok installed
+
+Package: vcpkg-cmake-get-vars
+Version: 2025-05-29
+Depends: vcpkg-cmake
+Architecture: x64-windows
+Multi-Arch: same
+Abi: c27b61eb8dfdf95da46134e07d49f765c36c7c1cb110e78ac3d0a25d0d1d9190
+Status: install ok installed
+
+Package: vcpkg-tool-meson
+Version: 1.12.1
+Port-Version: 2
+Depends: vcpkg-cmake-get-vars
+Architecture: x64-windows
+Multi-Arch: same
+Abi: a6b64e180a5e79394b47f199bd1ffb9d0d408355520f83fbc05bdaf2e9b1e5d6
+Description: Meson build system
+Status: install ok installed
+
+Package: lcms
+Version: 2.19.1
+Port-Version: 1
+Depends: vcpkg-tool-meson
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 01364e0fad01c7614796cdeb8bf932e53b45fa661d1ff982500545eda1de2a36
+Description: Little CMS.
+Status: install ok installed
+
+Package: jasper
+Version: 4.2.9
+Depends: libjpeg-turbo, vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: d695bd29253979e718349e17704a53948df2d45a3cc69d61b4ae0e0c3059ae00
+Description: Open source implementation of the JPEG-2000 Part-1 standard
+Status: install ok installed
+
+Package: devil
+Version: 1.8.0
+Port-Version: 13
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: a3565d04cecd566079c8650cb6a36b91aa6bc80e98b1e66e8220c7abd50b18e8
+Description: A full featured cross-platform image library
+Default-Features: jasper, lcms, libjpeg, libpng, openexr, tiff
+Status: install ok installed
+
+Package: devil
+Feature: jasper
+Depends: jasper
+Architecture: x64-windows
+Multi-Arch: same
+Description: Use JasPer for .jp2 (and some .icns) support
+Status: install ok installed
+
+Package: devil
+Feature: lcms
+Depends: lcms
+Architecture: x64-windows
+Multi-Arch: same
+Description: Use Little CMS for color profiles
+Status: install ok installed
+
+Package: devil
+Feature: libjpeg
+Depends: libjpeg-turbo
+Architecture: x64-windows
+Multi-Arch: same
+Description: Use Libjpeg for .jpg (and some .blp) support
+Status: install ok installed
+
+Package: devil
+Feature: libpng
+Depends: libpng
+Architecture: x64-windows
+Multi-Arch: same
+Description: Use Libpng for .png (and some .ico)
+Status: install ok installed
+
+Package: devil
+Feature: openexr
+Depends: openexr
+Architecture: x64-windows
+Multi-Arch: same
+Description: Use openexr
+Status: install ok installed
+
+Package: devil
+Feature: tiff
+Depends: tiff
+Architecture: x64-windows
+Multi-Arch: same
+Description: Use Libtiff for .tif support
+Status: install ok installed
+
+Package: egl-registry
+Version: 2026-11-06
+Architecture: x64-windows
+Multi-Arch: same
+Abi: ba4a38dfd1428ba1e7f0b8bdbb4a29618c826a68e7b148b98d0f8a9690704f25
+Description: EGL API and Extension Registry
+Status: install ok installed
+
+Package: opengl-registry
+Version: 2026-08-03
+Depends: egl-registry
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 61066d5370deeb8b61af666945584cc715ad408477bff05cd282ebaa3be379cb
+Description: OpenGL, OpenGL ES, and OpenGL ES-SC API and Extension Registry
+Status: install ok installed
+
+Package: opengl
+Version: 2022-12-04
+Port-Version: 3
+Depends: opengl-registry
+Architecture: x64-windows
+Multi-Arch: same
+Abi: b3421deeaf0efc4f931e04c4930e01ec0a34f5a0b1a3b0d00a7da62c28cf7c73
+Description: Open Graphics Library (OpenGL)[3][4][5] is a cross-language, cross-platform application programming interface (API) for rendering 2D and 3D vector graphics.
+Status: install ok installed
+
+Package: freeglut
+Version: 3.8.0
+Depends: opengl, vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 9d213dd8717cf1798f3f55a907b86e27b3a66c1bcdc0118405433fd89263f8a5
+Description: A free OpenGL utility toolkit, the open-sourced alternative to the GLUT library.
+Status: install ok installed
+
+Package: glew
+Version: 2.3.1
+Port-Version: 1
+Depends: opengl, vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 589f01d44ab66ed128f488e92f0866e556db350df592d5bedcf29298819bddfb
+Description: The OpenGL Extension Wrangler Library (GLEW) is a cross-platform open-source C/C++ extension loading library.
+Status: install ok installed
+

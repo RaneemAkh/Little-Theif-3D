@@ -1,0 +1,3 @@
+C:/Users/hp/OneDrive/Desktop/little-thief-3d/build/CMakeFiles/LittleThief3D.dir
+C:/Users/hp/OneDrive/Desktop/little-thief-3d/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/hp/OneDrive/Desktop/little-thief-3d/build/CMakeFiles/ZERO_CHECK.dir

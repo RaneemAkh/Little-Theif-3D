@@ -1,0 +1,62 @@
+Detecting compiler hash for triplet x64-windows...
+Compiler found: C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe
+The following packages are already installed:
+    devil[core,tiff,openexr,libpng,libjpeg,lcms,jasper]:x64-windows@1.8.0#13
+  * egl-registry:x64-windows@2026-11-06
+    freeglut:x64-windows@3.8.0
+    glew:x64-windows@2.3.1#1
+  * imath:x64-windows@3.2.3#1
+  * jasper:x64-windows@4.2.9
+  * lcms:x64-windows@2.19.1#1
+  * libdeflate[core,zlib,gzip,decompression,compression]:x64-windows@1.26
+  * libjpeg-turbo:x64-windows@3.2.1#1
+  * liblzma:x64-windows@5.8.4
+  * libpng:x64-windows@1.6.59#1
+  * openexr:x64-windows@3.5.5
+  * opengl:x64-windows@2022-12-04#3
+  * opengl-registry:x64-windows@2026-08-03
+  * openjph:x64-windows@0.32.0#1
+  * tiff[core,zip,lzma,jpeg]:x64-windows@4.7.2
+  * vcpkg-cmake:x64-windows@2026-11-09
+  * vcpkg-cmake-config:x64-windows@2026-07-21
+  * vcpkg-cmake-get-vars:x64-windows@2025-05-29
+  * vcpkg-tool-meson:x64-windows@1.12.1#2
+  * zlib:x64-windows@1.4
+  * zstd:x64-windows@1.6.0
+devil provides pkg-config modules:
+
+  # Developer's Image Library - DevIL part (just image load/save)
+  DevIL
+
+  # Developer's Image Library - ILU part (image library utilities)
+  ILU
+
+  # Developer's Image Library - ILUT part (connection to higher level libraries)
+  ILUT
+
+freeglut provides CMake targets:
+
+    find_package(FreeGLUT CONFIG REQUIRED)
+    target_link_libraries(main PRIVATE $<IF:$<TARGET_EXISTS:FreeGLUT::freeglut>,FreeGLUT::freeglut,FreeGLUT::freeglut_static>)
+
+freeglut is compatible with built-in CMake targets:
+
+    find_package(GLUT REQUIRED)
+    target_link_libraries(main PRIVATE GLUT::GLUT)
+
+glew provides CMake targets:
+
+  # Legacy CMake find module
+  find_package(GLEW REQUIRED)
+  target_link_libraries(main PRIVATE GLEW::GLEW)
+
+  # Modern CMake config package
+  find_package(GLEW CONFIG REQUIRED)
+  target_link_libraries(main PRIVATE GLEW::GLEW)
+
+glew provides pkg-config modules:
+
+  # The OpenGL Extension Wrangler library
+  glew
+
+All requested installations completed successfully in: 1.4 ms
